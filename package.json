@@ -9,7 +9,11 @@
     "Alexander Ustimenko <a@ustimen.co> (http://ustimen.co/)"
   ],
   "description": "Pure Javascript implementation of WebCrypto API interfaces and Public Key Infrastructure for GOST algorithms (Russian Cryptographic Standards)",
-  "main": "./lib",
+  "main": "./src/index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "bun test"
+  },
   "bin": {
     "gost-export-cryptopro-key": "./bin/export-cryptopro-key.js",
     "gost-export-signalcom-key": "./bin/export-signalcom-key.js"
@@ -33,5 +37,12 @@
   ],
   "dependencies": {
     "cli": "^0.4.5"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
   }
 }
